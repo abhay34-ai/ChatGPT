@@ -45,9 +45,8 @@ chatgpt-gemini-vanilla/
 
 **Abhay Thakre**
 Portfolio: [https://abhay-portfolio-34.vercel.app/](https://abhay-portfolio-34.vercel.app/)
+
 LinkedIn: [https://www.linkedin.com/in/abhay-thakre-a402b1370/](https://www.linkedin.com/in/abhay-thakre-a402b1370/)
 Email: [thakreabhay450@gmail.com](mailto:thakreabhay450@gmail.com)
 
----
 
-need this dropped into a `README.md` file or want me to generate the folder/files for you?
